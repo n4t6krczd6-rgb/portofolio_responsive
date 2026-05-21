@@ -1,11 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/style/output.css">
     <title>Portofolio</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <header class="px-6 py-4">
+      <input type="checkbox" id="toggle-menu" class="hidden peer" />
+      <!-- logo -->
+
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-2 font-bold">
+          <img
+            src="src/asset/logo/logo.png"
+            alt="LOGO DU PORTOFOLIO"
+            class="w-8 h-8"
+          />
+          <span>Personnal</span>
+        </div>
+
+        <!-- Navigation sur desktop -->
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            href="#"
+            class="text-sm hover:text-amber-500 transition-colors duration-300"
+            >About Me</a
+          >
+          <a
+            href="#"
+            class="text-sm hover:text-amber-500 transition-colors duration-300"
+            >Skills</a
+          >
+          <a
+            href="#"
+            class="text-sm hover:text-amber-500 transition-colors duration-300"
+            >Project</a
+          >
+          <a
+            href="#"
+            class="text-sm hover:text-amber-500 transition-colors duration-300"
+            >Contact Me</a
+          >
+        </nav>
+        <!-- Bouton visible sur desktop -->
+
+        <button
+          class="hidden md:flex items-center gap-2 bg-black text-white text-sm font-medium px-5 py-2.5 rounded"
+        >
+          Resume
+          <img src="src/asset/Icon/icon.png" alt="" class="w-4 h-4" />
+        </button>
+
+        <!-- Bouton visible sur mobile -->
+        <label for="toggle-menu" class="md:hidden cursor-pointer">
+          <span class="text-3xl">☰</span>
+        </label>
+      </div>
+
+    </header>
+  </body>
 </html>
