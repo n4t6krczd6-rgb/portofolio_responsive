@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="src/style/output.css">
+    <link rel="stylesheet" href="src/style/output.css" />
     <title>Portofolio</title>
   </head>
   <body>
-    <header class="px-6 py-4">
+    <header class="px-6 py-4 sticky top-0 bg-white z-50">
       <input type="checkbox" id="toggle-menu" class="hidden peer" />
       <!-- logo -->
 
@@ -59,6 +59,38 @@
         </label>
       </div>
 
+      <!-- Menu pour mobile -->
+
+      <nav class="hidden peer-checked:flex flex-col gap-4 pt-4 pb-2">
+        <a
+          href="#"
+          class="text-sm border-b border-gray-100 pb-3 hover:text-amber-500 transition-colors duration-300"
+          >About Me</a
+        >
+        <a
+          href="#"
+          class="text-sm border-b border-gray-100 pb-3 hover:text-amber-500 transition-colors duration-300"
+          >Skills</a
+        >
+        <a
+          href="#"
+          class="text-sm border-b border-gray-100 pb-3 hover:text-amber-500 transition-colors duration-300"
+          >Project</a
+        >
+        <a
+          href="#"
+          class="text-sm border-b border-gray-100 pb-3 hover:text-amber-500 transition-colors duration-300"
+          >Contact Me</a
+        >
+        <button
+          class="flex items-center justify-center gap-2 bg-black text-white text-sm font-medium px-5 py-2.5 rounded w-full"
+        >
+          Resume
+          <img src="src/asset/Icon/icon.png" alt="download" class="w-4 h-4" />
+        </button>
+      </nav>
     </header>
+
+   
   </body>
 </html>
